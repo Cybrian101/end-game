@@ -1,0 +1,9 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/recruiter/login": "pages/recruiter/login.js",
+  "/recruiter/dashboard": "pages/recruiter/dashboard.js",
+  "/api/match-candidates": "pages/api/match-candidates.js",
+  "/": "pages/index.js"
+}
