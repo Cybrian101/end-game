@@ -14,7 +14,7 @@
     "framer-motion": "10.16.16",
     "langchain": "^0.3.30",
     "lucide-react": "0.294.0",
-    "next": "15.4.6",
+    "next": "15.4.10",
     "pdf-parse": "^1.1.1",
     "pdfjs-dist": "^5.4.54",
     "react": "18.2.0",
